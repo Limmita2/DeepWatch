@@ -1,0 +1,17 @@
+# Video Object Detector — зависимости
+# Установка: pip install -r requirements.txt
+
+# YOLOv8
+ultralytics>=8.0.0
+
+# Графический интерфейс
+PyQt6>=6.4.0
+
+# Компьютерное зрение
+opencv-python>=4.8.0
+
+# GPU (CUDA) — установить отдельно под свой CUDA:
+# pip install torch torchvision --index-url https://download.pytorch.org/whl/cu121
+
+# Определение пола (опционально, повышает точность)
+# deepface>=0.0.89
